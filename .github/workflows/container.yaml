@@ -45,6 +45,7 @@ jobs:
     needs: ci
     uses: abhi1693/actions/.github/workflows/container-images.yml@v1
     with:
+      enable-cache: true
       manifest: .github/images.json
       publish: true
       version: ${{ needs.ci.outputs.version }}
